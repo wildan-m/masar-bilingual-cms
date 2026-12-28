@@ -35,10 +35,10 @@ class SubmitProposalRequestTest extends TestCase
     private function validInput(array $overrides = []): array
     {
         return [
-            'name' => 'Priya Raman',
-            'company' => 'Greenfield International School',
-            'email' => 'priya.raman@clients.masar.test',
-            'phone' => '+971 55 000 4182',
+            'name' => 'Test Client 3',
+            'company' => 'Test School 3',
+            'email' => 'client3@clients.quorvane.test',
+            'phone' => '+971 00 000 0003',
             'sector_id' => Sector::factory()->create()->id,
             'project_location' => 'Mohammed Bin Zayed City',
             'message' => 'Design of a two-storey extension with eight classrooms and a multipurpose hall.',
@@ -165,10 +165,10 @@ class SubmitProposalRequestTest extends TestCase
 
     public function test_phone_numbers_typed_with_arabic_indic_digits_are_accepted(): void
     {
-        $this->post('/ar/request-for-proposal', $this->validInput(['phone' => '+٩٧١ ٥٠ ٠٠٠ ٢٢٣١']))
+        $this->post('/ar/request-for-proposal', $this->validInput(['phone' => '+٩٧١ ٠٠ ٠٠٠ ٠٠٠١']))
             ->assertSessionHasNoErrors();
 
-        $this->assertSame('+971 50 000 2231', ProposalRequest::query()->sole()->phone);
+        $this->assertSame('+971 00 000 0001', ProposalRequest::query()->sole()->phone);
         $this->assertSame('ar', ProposalRequest::query()->sole()->locale);
     }
 
@@ -176,7 +176,7 @@ class SubmitProposalRequestTest extends TestCase
     {
         $this->intake();
 
-        $this->post('/en/request-for-proposal', $this->validInput(['website' => 'https://spam.masar.test']))
+        $this->post('/en/request-for-proposal', $this->validInput(['website' => 'https://spam.quorvane.test']))
             ->assertRedirect('/en/request-for-proposal/thank-you')
             ->assertSessionMissing('rfp_reference');
 

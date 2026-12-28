@@ -163,8 +163,8 @@ class ProposalRequestHandlingTest extends TestCase
     public function test_the_csv_export_handles_arabic_text_and_neutralises_formulas(): void
     {
         $this->request->update([
-            'name' => 'عائشة الكعبي',
-            'company' => '=HYPERLINK("https://spam.masar.test")',
+            'name' => 'عميل اختبار 1',
+            'company' => '=HYPERLINK("https://spam.quorvane.test")',
         ]);
         $this->actingAs($this->intake());
 
@@ -175,9 +175,9 @@ class ProposalRequestHandlingTest extends TestCase
         $csv = (string) ob_get_clean();
 
         $this->assertStringStartsWith("\u{FEFF}Reference,Received,Status", $csv);
-        $this->assertStringContainsString('عائشة الكعبي', $csv);
+        $this->assertStringContainsString('عميل اختبار 1', $csv);
         $this->assertStringContainsString($this->request->reference, $csv);
-        $this->assertStringContainsString('"\'=HYPERLINK(""https://spam.masar.test"")"', $csv);
+        $this->assertStringContainsString('"\'=HYPERLINK(""https://spam.quorvane.test"")"', $csv);
         $this->assertSame(1, ActivityLog::query()->where('event', ActivityEvent::Exported)->count());
     }
 

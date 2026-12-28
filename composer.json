@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "masar/website",
+    "name": "quorvane/website",
     "type": "project",
-    "description": "Bilingual (English/Arabic) corporate website and CMS of Masar Engineering Consultants.",
+    "description": "Bilingual (English/Arabic) corporate website and CMS of Quorvane Engineering Consultants.",
     "keywords": [
         "laravel",
         "filament",

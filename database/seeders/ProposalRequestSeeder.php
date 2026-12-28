@@ -83,8 +83,8 @@ class ProposalRequestSeeder extends Seeder
         return [
             [
                 'received' => '2026-10-26 10:42', 'locale' => 'ar', 'sector' => 'buildings-and-real-estate',
-                'name' => 'عائشة الكعبي', 'company' => 'واحة السدر للتطوير العقاري',
-                'email' => 'aisha.alkaabi@clients.masar.test', 'phone' => '+971 50 000 2231',
+                'name' => 'عميل اختبار 1', 'company' => 'شركة اختبار 1',
+                'email' => 'client1@clients.quorvane.test', 'phone' => '+971 00 000 0001',
                 'project_location' => 'الفوعة، العين',
                 'message' => 'نخطط لتطوير مجمع سكني من 120 فيلا في منطقة الفوعة بالعين، ونرغب في الحصول على عرض فني ومالي للتصميم الإنشائي والكهروميكانيكي والإشراف على التنفيذ. التصميم المعماري المبدئي جاهز، ونستهدف طرح المناقصة في الربع الأول من العام المقبل.',
                 'attachment' => [
@@ -96,21 +96,21 @@ class ProposalRequestSeeder extends Seeder
             ],
             [
                 'received' => '2026-10-24 15:08', 'locale' => 'en', 'sector' => 'industry-and-energy',
-                'name' => 'James Holloway', 'company' => 'Harbourline Marine Services',
-                'email' => 'james.holloway@clients.masar.test', 'phone' => '+971 2 000 7710',
+                'name' => 'Test Client 2', 'company' => 'Test Company 2',
+                'email' => 'client2@clients.quorvane.test', 'phone' => '+971 00 000 0002',
                 'project_location' => 'Mina Zayed, Abu Dhabi',
                 'message' => 'We are expanding our boatyard and need a structural assessment of an existing slipway, plus the design of a new pier for a 40-tonne travel lift. Please let us know your availability for a site visit in the coming weeks.',
                 'history' => [],
             ],
             [
                 'received' => '2026-10-19 09:15', 'locale' => 'en', 'sector' => 'education-and-healthcare',
-                'name' => 'Priya Raman', 'company' => 'Greenfield International School',
-                'email' => 'priya.raman@clients.masar.test', 'phone' => '+971 55 000 4182',
+                'name' => 'Test Client 3', 'company' => 'Test School 3',
+                'email' => 'client3@clients.quorvane.test', 'phone' => '+971 00 000 0003',
                 'project_location' => 'Mohammed Bin Zayed City, Abu Dhabi',
                 'message' => 'We would like a proposal for the design of a two-storey extension with eight classrooms and a multipurpose hall. The school stays open during construction, so phasing and site safety are key concerns for us.',
                 'attachment' => [
                     'name' => 'Extension brief v2.pdf',
-                    'title' => 'Greenfield International School - extension brief',
+                    'title' => 'Test School 3 - extension brief',
                     'lines' => ['Eight classrooms and a multipurpose hall', 'Two storeys, approx. 2,400 m2', 'Works phased around the school calendar'],
                 ],
                 'history' => [['2026-10-20 11:30', ProposalRequestStatus::InReview]],
@@ -118,8 +118,8 @@ class ProposalRequestSeeder extends Seeder
             ],
             [
                 'received' => '2026-10-14 13:50', 'locale' => 'ar', 'sector' => 'utilities-and-water',
-                'name' => 'خالد المنصوري', 'company' => 'مجموعة سنام للمقاولات',
-                'email' => 'k.almansoori@clients.masar.test', 'phone' => '+971 50 000 6634',
+                'name' => 'عميل اختبار 4', 'company' => 'شركة اختبار 4',
+                'email' => 'client4@clients.quorvane.test', 'phone' => '+971 00 000 0004',
                 'project_location' => 'مدينة زايد، الظفرة',
                 'message' => 'نحتاج إلى استشاري لتصميم شبكة تصريف مياه الأمطار ومحطة ضخ لمشروع سكني جديد، مع إعداد وثائق المناقصة والإشراف على التنفيذ. نرجو تزويدنا بعرضكم وبخبراتكم في مشاريع مماثلة.',
                 'history' => [['2026-10-15 10:05', ProposalRequestStatus::InReview]],
@@ -127,8 +127,8 @@ class ProposalRequestSeeder extends Seeder
             ],
             [
                 'received' => '2026-10-02 08:40', 'locale' => 'en', 'sector' => 'buildings-and-real-estate',
-                'name' => 'Michael Grant', 'company' => 'Sunline Hospitality',
-                'email' => 'michael.grant@clients.masar.test', 'phone' => '+971 4 000 3390',
+                'name' => 'Test Client 5', 'company' => 'Test Company 5',
+                'email' => 'client5@clients.quorvane.test', 'phone' => '+971 00 000 0005',
                 'project_location' => 'Saadiyat Island, Abu Dhabi',
                 'message' => 'Refurbishment of a 180-key hotel, including full replacement of the MEP systems while the hotel remains partly operational. We need an energy audit as well as design and site supervision.',
                 'history' => [
@@ -139,8 +139,8 @@ class ProposalRequestSeeder extends Seeder
             ],
             [
                 'received' => '2026-09-21 12:10', 'locale' => 'ar', 'sector' => 'industry-and-energy',
-                'name' => 'مريم الشامسي', 'company' => 'دروب الخليج للخدمات اللوجستية',
-                'email' => 'maryam.alshamsi@clients.masar.test', 'phone' => '+971 56 000 9021',
+                'name' => 'عميل اختبار 6', 'company' => 'شركة اختبار 6',
+                'email' => 'client6@clients.quorvane.test', 'phone' => '+971 00 000 0006',
                 'project_location' => 'مصفح، أبوظبي',
                 'message' => 'نرغب في الحصول على دراسة لتحسين التربة وتصميم الأساسات لموقع مستودع جديد بمساحة 15 ألف متر مربع.',
                 'history' => [

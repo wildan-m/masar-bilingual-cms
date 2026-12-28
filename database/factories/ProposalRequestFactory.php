@@ -19,7 +19,7 @@ class ProposalRequestFactory extends Factory
         return [
             'name' => fake()->name(),
             'company' => fake()->company(),
-            'email' => fake()->unique()->userName().'@clients.masar.test',
+            'email' => fake()->unique()->userName().'@clients.quorvane.test',
             'phone' => '+971 50 '.fake()->numerify('### ####'),
             'project_location' => fake()->randomElement(['Abu Dhabi', 'Dubai', 'Al Ain', 'Sharjah']),
             'message' => fake()->paragraph(4),

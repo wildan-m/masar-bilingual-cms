@@ -50,8 +50,8 @@ class LocalizedTextTest extends TestCase
     {
         App::setLocale('ar');
 
-        $this->assertSame(['ar' => 'مسار'], LocalizedText::make('مسار')->jsonSerialize());
-        $this->assertSame(['en' => 'Masar'], LocalizedText::make('{"en":"Masar"}')->jsonSerialize());
+        $this->assertSame(['ar' => 'كورفان'], LocalizedText::make('كورفان')->jsonSerialize());
+        $this->assertSame(['en' => 'Quorvane'], LocalizedText::make('{"en":"Quorvane"}')->jsonSerialize());
     }
 
     public function test_string_conversion_uses_the_current_locale(): void

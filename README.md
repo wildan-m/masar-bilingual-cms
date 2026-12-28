@@ -1,14 +1,18 @@
-# Masar Engineering Consultants: website and CMS
+# Masar CMS: a bilingual website and its content management system
 
-The bilingual (English and Arabic) website of **Masar Engineering Consultants**, an engineering consultancy based in Abu Dhabi, together with the content management system the marketing team uses to run it and the intake desk the proposals team uses to handle incoming requests for proposal (RFPs).
+The bilingual (English and Arabic) website of **Quorvane Engineering Consultants**, an engineering consultancy based in Abu Dhabi, together with the content management system the marketing team uses to run it and the intake desk the proposals team uses to handle incoming requests for proposal (RFPs).
 
 Built with Laravel 13, Filament 5, Blade, Tailwind CSS 4 and Vite.
 
+> [!NOTE]
+> **Test data only.** The business, the people and every record in this repository and its
+> recording are made up. None of it is real client data.
+
 ## Walkthrough
 
-![Walkthrough of the CMS: bilingual editing, the public site in both languages, the RFP workflow, the activity log and role-based access](docs/masar-cms-walkthrough.gif)
+![Walkthrough of the CMS: the public site in both languages, the request form, the RFP workflow, the activity log, bilingual editing and role-based access](docs/masar-cms-walkthrough.gif)
 
-The recording shows the dashboard, a project edited in English and in Arabic, the same page on the public site in both languages, a request for proposal moved through the workflow, the activity log entry it creates, the users and their roles, and the content editor being refused the requests screen.
+The recording shows a project page on the public site in English and in Arabic, a visitor sending a request for proposal and getting a reference number, the dashboard and the request list, the request moved into review, the activity log entry it creates, the same project edited in both languages, the users and their roles, and the content editor being refused the requests screen.
 
 ## Features
 
@@ -188,9 +192,9 @@ Local accounts created by the seeder (for local development only, never in produ
 
 | Role | Email | Password |
 | --- | --- | --- |
-| Administrator | admin@masar.test | `Admin#Local2026` |
-| Content editor | editor@masar.test | `Editor#Local2026` |
-| RFP intake | intake@masar.test | `Intake#Local2026` |
+| Administrator | admin@quorvane.test | `Admin#Local2026` |
+| Content editor | editor@quorvane.test | `Editor#Local2026` |
+| RFP intake | intake@quorvane.test | `Intake#Local2026` |
 
 The seeded content includes six disciplines, nine projects, six news articles, three pages, site settings and six requests for proposal at different workflow stages (two with attachments). One project and one news article are deliberately not fully translated, so the fallback behaviour and the translation flags are visible straight away.
 
@@ -212,3 +216,7 @@ The feature tests run against an in-memory SQLite database and cover the locale 
 - Run a queue worker for notification emails and `php artisan schedule:run` every minute (activity log pruning).
 - Point `RFP_ATTACHMENT_DISK` at a private bucket and keep `upload_max_filesize` / `post_max_size` above 10 MB.
 - Deploy with `composer install --no-dev`, `npm ci && npm run build`, `php artisan migrate --force` and `php artisan optimize`.
+
+## License
+
+Proprietary, all rights reserved. The repository is public so the code can be read; using, copying or distributing it needs written permission. See [LICENSE](LICENSE).

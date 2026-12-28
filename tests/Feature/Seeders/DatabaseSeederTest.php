@@ -24,7 +24,7 @@ class DatabaseSeederTest extends TestCase
         $this->seed(DatabaseSeeder::class);
 
         foreach (Role::cases() as $role) {
-            $this->assertTrue(User::query()->where('role', $role)->where('email', 'like', '%@masar.test')->exists());
+            $this->assertTrue(User::query()->where('role', $role)->where('email', 'like', '%@quorvane.test')->exists());
         }
 
         $this->assertSame(9, Project::query()->count());
@@ -46,7 +46,7 @@ class DatabaseSeederTest extends TestCase
         Storage::fake('private');
         $this->seed(DatabaseSeeder::class);
 
-        $this->actingAs(User::query()->where('email', 'admin@masar.test')->sole());
+        $this->actingAs(User::query()->where('email', 'admin@quorvane.test')->sole());
 
         $request = ProposalRequest::query()->whereNotNull('attachment_path')->firstOrFail();
 

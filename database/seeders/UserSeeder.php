@@ -13,9 +13,9 @@ use Illuminate\Database\Seeder;
 class UserSeeder extends Seeder
 {
     public const ACCOUNTS = [
-        ['name' => 'Layla Haddad', 'email' => 'admin@masar.test', 'role' => Role::Admin, 'password' => 'Admin#Local2026'],
-        ['name' => 'Yousef Karim', 'email' => 'editor@masar.test', 'role' => Role::Editor, 'password' => 'Editor#Local2026'],
-        ['name' => 'Mariam Saleh', 'email' => 'intake@masar.test', 'role' => Role::Intake, 'password' => 'Intake#Local2026'],
+        ['name' => 'Test Administrator', 'email' => 'admin@quorvane.test', 'role' => Role::Admin, 'password' => 'Admin#Local2026'],
+        ['name' => 'Test Editor', 'email' => 'editor@quorvane.test', 'role' => Role::Editor, 'password' => 'Editor#Local2026'],
+        ['name' => 'Test Intake Officer', 'email' => 'intake@quorvane.test', 'role' => Role::Intake, 'password' => 'Intake#Local2026'],
     ];
 
     public function run(): void

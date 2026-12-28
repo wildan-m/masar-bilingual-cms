@@ -20,17 +20,17 @@ class SiteSettingsTest extends TestCase
 
         Livewire::test(ManageSiteSettings::class)
             ->fillForm([
-                'company_name' => ['en' => 'Masar Engineering Consultants', 'ar' => 'مسار للاستشارات الهندسية'],
+                'company_name' => ['en' => 'Quorvane Engineering Consultants', 'ar' => 'كورفان للاستشارات الهندسية'],
                 'hero_title' => ['en' => 'Engineering that lasts', 'ar' => 'هندسة تدوم'],
-                'phone' => '+971 2 000 0148',
-                'linkedin_url' => 'https://www.linkedin.com/company/masar-engineering-consultants',
+                'phone' => '+971 00 000 0000',
+                'linkedin_url' => 'https://www.linkedin.com/company/quorvane-engineering-consultants',
             ])
             ->call('save')
             ->assertHasNoFormErrors();
 
         $settings = app(SiteSettings::class);
         $this->assertSame('هندسة تدوم', $settings->text('hero_title')->get('ar'));
-        $this->assertSame('+971 2 000 0148', $settings->get('phone'));
+        $this->assertSame('+971 00 000 0000', $settings->get('phone'));
 
         $this->get('/ar')->assertSee('هندسة تدوم')->assertSee('لينكدإن');
         $this->get('/en')->assertSee('Engineering that lasts');
@@ -56,7 +56,7 @@ class SiteSettingsTest extends TestCase
         $this->actingAs($this->admin());
 
         Livewire::test(ManageSiteSettings::class)
-            ->fillForm(['company_name' => ['en' => '', 'ar' => 'مسار'], 'hero_title' => ['en' => 'Headline']])
+            ->fillForm(['company_name' => ['en' => '', 'ar' => 'كورفان'], 'hero_title' => ['en' => 'Headline']])
             ->call('save')
             ->assertHasFormErrors(['company_name.en' => 'required']);
     }

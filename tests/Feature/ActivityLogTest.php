@@ -52,7 +52,7 @@ class ActivityLogTest extends TestCase
         $this->assertSame(['password'], $update->properties['redacted']);
         $this->assertStringNotContainsString($user->password, json_encode(ActivityLog::all()->pluck('properties')));
 
-        $request = ProposalRequest::factory()->create(['email' => 'client@clients.masar.test', 'message' => 'Confidential scope']);
+        $request = ProposalRequest::factory()->create(['email' => 'client@clients.quorvane.test', 'message' => 'Confidential scope']);
         $created = ActivityLog::query()->where('subject_type', 'proposal_request')->sole()->properties;
 
         $this->assertArrayNotHasKey('email', $created['attributes']);

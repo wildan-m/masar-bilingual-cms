@@ -137,7 +137,7 @@ return [
         'thanks' => [
             'title' => 'Thank you',
             'heading' => 'Your request has been received',
-            'text' => 'Thank you for considering Masar. A member of our proposals team will review your request and contact you within two working days.',
+            'text' => 'Thank you for considering Quorvane. A member of our proposals team will review your request and contact you within two working days.',
             'reference' => 'Your reference number is :reference. Please quote it in any correspondence.',
             'back_home' => 'Back to the home page',
         ],

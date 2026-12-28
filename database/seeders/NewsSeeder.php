@@ -63,17 +63,17 @@ class NewsSeeder extends Seeder
             [
                 'category' => 'company-news', 'date' => '2026-09-14', 'scene' => 'towers', 'palette' => 'sea',
                 'title' => [
-                    'en' => 'Masar opens a Dubai office to support growing work in the northern emirates',
-                    'ar' => 'مسار تفتتح مكتبًا في دبي لمواكبة تنامي أعمالها في الإمارات الشمالية',
+                    'en' => 'Quorvane opens a Dubai office to support growing work in the northern emirates',
+                    'ar' => 'كورفان تفتتح مكتبًا في دبي لمواكبة تنامي أعمالها في الإمارات الشمالية',
                 ],
-                'slug' => ['en' => 'masar-opens-dubai-office', 'ar' => 'مسار-تفتتح-مكتبا-في-دبي'],
+                'slug' => ['en' => 'quorvane-opens-dubai-office', 'ar' => 'كورفان-تفتتح-مكتبا-في-دبي'],
                 'excerpt' => [
                     'en' => 'The new office in Dubai Hills brings our design and site supervision teams closer to clients in Dubai and the northern emirates.',
                     'ar' => 'يقرّب المكتب الجديد في دبي هيلز فرق التصميم والإشراف على التنفيذ لدينا من عملائنا في دبي والإمارات الشمالية.',
                 ],
                 'body' => [
-                    'en' => '<p>Masar Engineering Consultants has opened its second office, in Dubai Hills, to support a growing number of projects in Dubai, Sharjah and Ras Al Khaimah. The office will host 40 engineers and site supervisors by the end of the year.</p><p>"Half of our current project hours are now north of Abu Dhabi," said the firm\'s managing director. "Being closer to our clients and sites means faster decisions and more time on site for our supervision teams."</p><p>The Abu Dhabi studio remains the firm\'s headquarters and the home of its design disciplines.</p>',
-                    'ar' => '<p>افتتحت مسار للاستشارات الهندسية مكتبها الثاني في دبي هيلز لمواكبة العدد المتزايد من المشاريع في دبي والشارقة ورأس الخيمة. وسيضم المكتب 40 مهندسًا ومشرفًا للمواقع بحلول نهاية العام.</p><p>وقال المدير العام للشركة: «باتت نصف ساعات العمل في مشاريعنا الحالية شمال أبوظبي، والقرب من عملائنا ومواقعنا يعني قرارات أسرع ووقتًا أطول في المواقع لفرق الإشراف لدينا».</p><p>ويبقى استوديو أبوظبي المقر الرئيسي للشركة وموطن تخصصاتها التصميمية.</p>',
+                    'en' => '<p>Quorvane Engineering Consultants has opened its second office, in Dubai Hills, to support a growing number of projects in Dubai, Sharjah and Ras Al Khaimah. The office will host 40 engineers and site supervisors by the end of the year.</p><p>"Half of our current project hours are now north of Abu Dhabi," said the firm\'s managing director. "Being closer to our clients and sites means faster decisions and more time on site for our supervision teams."</p><p>The Abu Dhabi studio remains the firm\'s headquarters and the home of its design disciplines.</p>',
+                    'ar' => '<p>افتتحت كورفان للاستشارات الهندسية مكتبها الثاني في دبي هيلز لمواكبة العدد المتزايد من المشاريع في دبي والشارقة ورأس الخيمة. وسيضم المكتب 40 مهندسًا ومشرفًا للمواقع بحلول نهاية العام.</p><p>وقال المدير العام للشركة: «باتت نصف ساعات العمل في مشاريعنا الحالية شمال أبوظبي، والقرب من عملائنا ومواقعنا يعني قرارات أسرع ووقتًا أطول في المواقع لفرق الإشراف لدينا».</p><p>ويبقى استوديو أبوظبي المقر الرئيسي للشركة وموطن تخصصاتها التصميمية.</p>',
                 ],
             ],
             [
@@ -88,8 +88,8 @@ class NewsSeeder extends Seeder
                     'ar' => 'باتت 11 ساحة مواقف تولّد 1.6 ميغاواط ذروة من الطاقة الشمسية لمساكن الموظفين في الرويس، ضمن المرحلة الأولى من ثلاث مراحل.',
                 ],
                 'body' => [
-                    'en' => '<p>The first phase of the Ruwais Solar Carport Programme has been energised. Eleven car parks serving staff housing now shade 1,450 vehicles and generate 1.6 MWp of solar power.</p><p>Masar designed a standard family of steel carport structures that are fabricated off site and bolted together on prepared foundations, allowing each car park to be completed in about six weeks.</p><p>Phases two and three will extend the programme to office and community car parks, bringing total capacity to 4.8 MWp.</p>',
-                    'ar' => '<p>شُغّلت المرحلة الأولى من برنامج مظلات المواقف الشمسية في الرويس، إذ باتت 11 ساحة مواقف تخدم مساكن الموظفين توفّر الظل لـ 1450 مركبة وتولّد 1.6 ميغاواط ذروة من الطاقة الشمسية.</p><p>وصمّمت مسار مجموعة قياسية من هياكل المظلات الفولاذية تُصنَّع خارج الموقع وتُجمَّع بالبراغي على أساسات مُعدّة مسبقًا، ما يتيح إنجاز كل ساحة مواقف في نحو ستة أسابيع.</p><p>وستوسّع المرحلتان الثانية والثالثة البرنامج ليشمل مواقف المكاتب والمرافق المجتمعية، لتصل القدرة الإجمالية إلى 4.8 ميغاواط ذروة.</p>',
+                    'en' => '<p>The first phase of the Ruwais Solar Carport Programme has been energised. Eleven car parks serving staff housing now shade 1,450 vehicles and generate 1.6 MWp of solar power.</p><p>Quorvane designed a standard family of steel carport structures that are fabricated off site and bolted together on prepared foundations, allowing each car park to be completed in about six weeks.</p><p>Phases two and three will extend the programme to office and community car parks, bringing total capacity to 4.8 MWp.</p>',
+                    'ar' => '<p>شُغّلت المرحلة الأولى من برنامج مظلات المواقف الشمسية في الرويس، إذ باتت 11 ساحة مواقف تخدم مساكن الموظفين توفّر الظل لـ 1450 مركبة وتولّد 1.6 ميغاواط ذروة من الطاقة الشمسية.</p><p>وصمّمت كورفان مجموعة قياسية من هياكل المظلات الفولاذية تُصنَّع خارج الموقع وتُجمَّع بالبراغي على أساسات مُعدّة مسبقًا، ما يتيح إنجاز كل ساحة مواقف في نحو ستة أسابيع.</p><p>وستوسّع المرحلتان الثانية والثالثة البرنامج ليشمل مواقف المكاتب والمرافق المجتمعية، لتصل القدرة الإجمالية إلى 4.8 ميغاواط ذروة.</p>',
                 ],
             ],
             [
@@ -111,8 +111,8 @@ class NewsSeeder extends Seeder
             [
                 'category' => 'company-news', 'date' => '2026-03-02',
                 'title' => [
-                    'en' => 'Masar renews ISO 9001, 14001 and 45001 certification',
-                    'ar' => 'مسار تجدّد شهادات الأيزو 9001 و14001 و45001',
+                    'en' => 'Quorvane renews ISO 9001, 14001 and 45001 certification',
+                    'ar' => 'كورفان تجدّد شهادات الأيزو 9001 و14001 و45001',
                 ],
                 'slug' => ['en' => 'iso-certification-renewed', 'ar' => 'تجديد-شهادات-الأيزو'],
                 'excerpt' => [
@@ -120,8 +120,8 @@ class NewsSeeder extends Seeder
                     'ar' => 'جدّد تدقيق خارجي اعتماد نظام الإدارة المتكامل لدينا في مجالات الجودة والبيئة والصحة والسلامة المهنية.',
                 ],
                 'body' => [
-                    'en' => '<p>Following a five-day external audit of our Abu Dhabi and Dubai offices and three active construction sites, Masar\'s integrated management system has been recertified to ISO 9001, ISO 14001 and ISO 45001.</p><p>The auditors highlighted the firm\'s digital site inspection records and the near-miss reporting culture on its supervision projects.</p>',
-                    'ar' => '<p>بعد تدقيق خارجي امتد خمسة أيام وشمل مكتبينا في أبوظبي ودبي وثلاثة مواقع إنشائية قيد التنفيذ، أُعيد اعتماد نظام الإدارة المتكامل في مسار وفق معايير الأيزو 9001 و14001 و45001.</p><p>وأشاد المدققون بسجلات التفتيش الرقمية في المواقع، وبثقافة الإبلاغ عن الحوادث الوشيكة في مشاريع الإشراف.</p>',
+                    'en' => '<p>Following a five-day external audit of our Abu Dhabi and Dubai offices and three active construction sites, Quorvane\'s integrated management system has been recertified to ISO 9001, ISO 14001 and ISO 45001.</p><p>The auditors highlighted the firm\'s digital site inspection records and the near-miss reporting culture on its supervision projects.</p>',
+                    'ar' => '<p>بعد تدقيق خارجي امتد خمسة أيام وشمل مكتبينا في أبوظبي ودبي وثلاثة مواقع إنشائية قيد التنفيذ، أُعيد اعتماد نظام الإدارة المتكامل في كورفان وفق معايير الأيزو 9001 و14001 و45001.</p><p>وأشاد المدققون بسجلات التفتيش الرقمية في المواقع، وبثقافة الإبلاغ عن الحوادث الوشيكة في مشاريع الإشراف.</p>',
                 ],
             ],
             [
